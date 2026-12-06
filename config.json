@@ -1,0 +1,10 @@
+{
+  "my_email": "riosdss59@gmail.com",
+  "my_database_url": "postgresql://neondb_owner:npg_zhsrB8ZyK1vD@ep-autumn-pond-bfw0vrd5-pooler.c-5.us-west-2.aws.neon.tech/neondb?sslmode=require&channel_binding=require",
+  "my_table": "sensor_data_virtual",
+  "shared_table": "TK_Sensor_Data_virtual",
+  "partner_email": "thomas.kessler6151@gmail.com",
+  "partner_database_url": "postgresql://neondb_owner:npg_jG5CKLugIE0M@ep-green-glade-ah3c9f4r-pooler.c-3.us-east-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require",
+  "partner_table": "Data_virtual",
+  "sharing_start": "2026-12-05T21:28:00-08:00"
+}
